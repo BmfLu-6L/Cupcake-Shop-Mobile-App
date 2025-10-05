@@ -1,0 +1,1034 @@
+2023-07-11T12:34:55.229+0530 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonMain] Assuming the daemon was started with following jvm opts: [--add-opens, java.base/java.util=ALL-UNNAMED, --add-opens, java.base/java.lang=ALL-UNNAMED, --add-opens, java.base/java.lang.invoke=ALL-UNNAMED, --add-opens, java.base/java.util=ALL-UNNAMED, --add-opens, java.prefs/java.util.prefs=ALL-UNNAMED, --add-opens, java.prefs/java.util.prefs=ALL-UNNAMED, --add-opens, java.base/java.nio.charset=ALL-UNNAMED, --add-opens, java.base/java.net=ALL-UNNAMED, --add-opens, java.base/java.util.concurrent.atomic=ALL-UNNAMED, -Xmx2048m, -Dfile.encoding=UTF-8, -Duser.country=US, -Duser.language=en, -Duser.variant]
+2023-07-11T12:34:55.400+0530 [DEBUG] [org.gradle.internal.nativeintegration.services.NativeServices] Native-platform posix files integration is not available. Continuing with fallback.
+2023-07-11T12:34:55.410+0530 [INFO] [org.gradle.launcher.daemon.server.Daemon] start() called on daemon - DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2023-07-11T12:34:55.515+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Software Loopback Interface 1
+2023-07-11T12:34:55.517+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? true
+2023-07-11T12:34:55.518+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /127.0.0.1
+2023-07-11T12:34:55.518+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding loopback address /0:0:0:0:0:0:0:1
+2023-07-11T12:34:55.519+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller
+2023-07-11T12:34:55.522+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.522+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:959d:d796:78db:16d7%eth0
+2023-07-11T12:34:55.522+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft 6to4 Adapter
+2023-07-11T12:34:55.524+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.525+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPTP)
+2023-07-11T12:34:55.527+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.527+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft IP-HTTPS Platform Adapter
+2023-07-11T12:34:55.529+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.529+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (PPPOE)
+2023-07-11T12:34:55.531+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.531+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (L2TP)
+2023-07-11T12:34:55.533+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.533+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)
+2023-07-11T12:34:55.535+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.535+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)
+2023-07-11T12:34:55.537+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.537+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter
+2023-07-11T12:34:55.538+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.538+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:7d0:71df:178d:24db%wlan0
+2023-07-11T12:34:55.538+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Teredo Tunneling Adapter
+2023-07-11T12:34:55.540+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.540+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2
+2023-07-11T12:34:55.541+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.542+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:8fd7:bb1f:c3ee:c7a8%wlan1
+2023-07-11T12:34:55.542+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (SSTP)
+2023-07-11T12:34:55.544+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.544+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IKEv2)
+2023-07-11T12:34:55.546+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.546+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)
+2023-07-11T12:34:55.547+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.547+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Kernel Debug Network Adapter
+2023-07-11T12:34:55.549+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.549+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface MediaTek Wi-Fi 6 MT7921 Wireless LAN Card
+2023-07-11T12:34:55.551+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.551+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /192.168.1.103
+2023-07-11T12:34:55.551+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding remote address /fe80:0:0:0:fbb1:16fe:437c:a16c%wlan2
+2023-07-11T12:34:55.552+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Bluetooth Device (Personal Area Network)
+2023-07-11T12:34:55.553+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.554+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-WFP Native MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.555+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.555+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-QoS Packet Scheduler-0000
+2023-07-11T12:34:55.557+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.557+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Realtek PCIe GbE Family Controller-WFP 802.3 MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.559+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.559+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface MediaTek Wi-Fi 6 MT7921 Wireless LAN Card-WFP Native MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.560+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.561+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface MediaTek Wi-Fi 6 MT7921 Wireless LAN Card-Virtual WiFi Filter Driver-0000
+2023-07-11T12:34:55.563+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.563+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface MediaTek Wi-Fi 6 MT7921 Wireless LAN Card-Native WiFi Filter Driver-0000
+2023-07-11T12:34:55.565+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.565+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface MediaTek Wi-Fi 6 MT7921 Wireless LAN Card-QoS Packet Scheduler-0000
+2023-07-11T12:34:55.566+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.566+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface MediaTek Wi-Fi 6 MT7921 Wireless LAN Card-WFP 802.3 MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.567+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.567+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP Native MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.569+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.569+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-Native WiFi Filter Driver-0000
+2023-07-11T12:34:55.570+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.570+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-QoS Packet Scheduler-0000
+2023-07-11T12:34:55.571+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.572+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter-WFP 802.3 MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.573+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.573+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-WFP Native MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.574+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.574+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-Native WiFi Filter Driver-0000
+2023-07-11T12:34:55.576+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.576+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-QoS Packet Scheduler-0000
+2023-07-11T12:34:55.577+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.577+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface Microsoft Wi-Fi Direct Virtual Adapter #2-WFP 802.3 MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.578+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.578+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-WFP Native MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.579+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.580+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IP)-QoS Packet Scheduler-0000
+2023-07-11T12:34:55.581+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.581+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-WFP Native MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.582+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.582+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (IPv6)-QoS Packet Scheduler-0000
+2023-07-11T12:34:55.583+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.584+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-WFP Native MAC Layer LightWeight Filter-0000
+2023-07-11T12:34:55.585+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.585+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Adding IP addresses for network interface WAN Miniport (Network Monitor)-QoS Packet Scheduler-0000
+2023-07-11T12:34:55.586+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.InetAddresses] Is this a loopback interface? false
+2023-07-11T12:34:55.590+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Listening on [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]].
+2023-07-11T12:34:55.601+0530 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] Daemon starting at: Tue Jul 11 12:34:55 IST 2023, with address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:34:55.601+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertising the daemon address to the clients: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:34:55.602+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Advertised daemon context: DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2023-07-11T12:34:55.603+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]], context: DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+2023-07-11T12:34:55.625+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:34:55.627+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:34:55.640+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:34:55.641+0530 [LIFECYCLE] [org.gradle.launcher.daemon.server.Daemon] Daemon server started.
+2023-07-11T12:34:55.643+0530 [DEBUG] [org.gradle.launcher.daemon.bootstrap.DaemonStartupCommunication] Completed writing the daemon greeting. Closing streams...
+2023-07-11T12:34:55.649+0530 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stopOnExpiration() called on daemon
+2023-07-11T12:34:55.650+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:63372 to /127.0.0.1:63371.
+2023-07-11T12:34:55.650+0530 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] awaitExpiration() called on daemon
+2023-07-11T12:34:55.651+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:34:55.797+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 22: received class org.gradle.launcher.daemon.protocol.Build
+2023-07-11T12:34:55.797+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 22: Received non-IO message from client: Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:34:55.798+0530 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}.
+2023-07-11T12:34:55.798+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin} with connection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63372.
+2023-07-11T12:34:55.802+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63372] after 0.0 minutes of idle
+2023-07-11T12:34:55.802+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:34:55.802+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:34:55.811+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:34:55.813+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:34:55.825+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:34:55.826+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:34:55.827+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:34:55.829+0530 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}. Dispatching build started information...
+2023-07-11T12:34:55.829+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 24: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@63009025
+2023-07-11T12:34:55.831+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 22: received class org.gradle.launcher.daemon.protocol.CloseInput
+2023-07-11T12:34:55.832+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 22: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@36f0aefc
+2023-07-11T12:34:55.834+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [USERDOMAIN_ROAMINGPROFILE, LOCALAPPDATA, PROCESSOR_LEVEL, USERDOMAIN, LOGONSERVER, FPS_BROWSER_APP_PROFILE_STRING, JAVA_HOME, SESSIONNAME, ALLUSERSPROFILE, PROCESSOR_ARCHITECTURE, PSModulePath, SystemDrive, OneDrive, APPDATA, USERNAME, ProgramFiles(x86), CommonProgramFiles, Path, FPS_BROWSER_USER_PROFILE_STRING, PATHEXT, DriverData, OS, COMPUTERNAME, PROCESSOR_REVISION, CommonProgramW6432, ComSpec, ProgramData, ProgramW6432, TEMP, HOMEPATH, SystemRoot, PROCESSOR_IDENTIFIER, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), ProgramFiles, PUBLIC, windir, NUMBER_OF_PROCESSORS, =::, IDEA_INITIAL_DIRECTORY, EFC_15168, ZES_ENABLE_SYSMAN]
+2023-07-11T12:34:55.845+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2023-07-11T12:34:55.845+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 2564). The daemon log file: C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon\7.4\daemon-2564.out.log
+2023-07-11T12:34:55.852+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting build in new daemon [memory: 2 GiB]
+2023-07-11T12:34:55.856+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+2023-07-11T12:34:55.856+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+2023-07-11T12:34:55.866+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2023-07-11T12:34:55.866+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+BUILD SUCCESSFUL in 59s
+2023-07-11T12:35:31.582+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2023-07-11T12:35:31.600+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:35:31.600+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63372]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@814cca9 with state Busy
+2023-07-11T12:35:31.600+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63372]
+2023-07-11T12:35:31.600+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:35:31.601+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:35:31.601+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:35:31.602+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:35:31.603+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:31.604+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:31.604+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:35:31.604+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@192beaf8]
+2023-07-11T12:35:31.604+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@192beaf8]
+2023-07-11T12:35:31.605+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=4cba4804-d563-46ba-9ab3-b5e6694b31b0, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:35:31.753+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 596627456 free
+2023-07-11T12:35:31.753+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:35:31.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 596627456 free
+2023-07-11T12:35:31.970+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 22: received class org.gradle.launcher.daemon.protocol.Finished
+2023-07-11T12:35:31.970+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 22: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@43f2c231
+2023-07-11T12:35:31.970+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@43f2c231
+2023-07-11T12:35:31.970+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: stopping connection
+2023-07-11T12:35:31.971+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2023-07-11T12:35:31.971+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 22: received null
+2023-07-11T12:35:31.971+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 22: Received end-of-input from client.
+2023-07-11T12:35:31.972+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 21: stopping connection
+2023-07-11T12:35:35.688+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:35.689+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:35.698+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:35.700+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:35.700+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:35.700+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:36.745+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 501305344 free
+2023-07-11T12:35:36.746+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:35:36.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 501305344 free
+2023-07-11T12:35:41.750+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 588021760 free
+2023-07-11T12:35:41.750+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:35:41.750+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 588021760 free
+2023-07-11T12:35:45.652+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:45.652+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:45.652+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:45.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:45.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:45.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:45.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:45.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:45.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:46.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 736034816 free
+2023-07-11T12:35:46.746+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:35:46.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 736034816 free
+2023-07-11T12:35:51.783+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 754102272 free
+2023-07-11T12:35:51.783+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:35:51.783+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 754102272 free
+2023-07-11T12:35:55.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:55.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:35:55.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:35:55.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:35:55.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:05.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:05.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:05.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:05.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:05.670+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:05.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:05.673+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:05.673+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:05.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:15.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:15.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:15.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:15.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:15.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:15.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:15.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:25.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:25.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:25.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:25.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:25.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:25.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:25.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:25.679+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:25.680+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:25.956+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Lock on journal cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1) requested by another process - releasing lock.
+2023-07-11T12:36:25.959+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for journal cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1)
+2023-07-11T12:36:25.972+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache file-access.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1\file-access.bin)
+2023-07-11T12:36:25.989+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on journal cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1).
+2023-07-11T12:36:25.993+0530 [DEBUG] [org.gradle.cache.internal.locklistener.FileLockCommunicator] Confirming lock release to Gradle process at port 51404 for lock with id -7206461151495637200.
+2023-07-11T12:36:25.999+0530 [DEBUG] [org.gradle.cache.internal.locklistener.FileLockCommunicator] Confirming lock release to Gradle process at port 51404 for lock with id -7206461151495637200.
+2023-07-11T12:36:26.751+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 801718272 free
+2023-07-11T12:36:26.752+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:36:26.752+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 801718272 free
+2023-07-11T12:36:35.682+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:35.682+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:35.698+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:35.700+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:35.700+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:35.701+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:35.702+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:35.703+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:35.703+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:45.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:45.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:45.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:45.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:45.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:45.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:45.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:45.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:55.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:55.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:55.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:55.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:55.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:55.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:36:55.670+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:36:55.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:36:55.675+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:05.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:05.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:05.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:05.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:05.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:05.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:05.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:05.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:05.675+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:11.753+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 685088768 free
+2023-07-11T12:37:11.753+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:11.753+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 685088768 free
+2023-07-11T12:37:15.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:15.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:15.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:15.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:15.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:15.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:15.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:16.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 738275328 free
+2023-07-11T12:37:16.748+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:16.749+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 738275328 free
+2023-07-11T12:37:21.752+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 736575488 free
+2023-07-11T12:37:21.753+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:21.753+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 736575488 free
+2023-07-11T12:37:25.653+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:25.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:25.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:25.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:25.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:25.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:25.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:25.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:25.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:26.743+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 774311936 free
+2023-07-11T12:37:26.747+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:26.747+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 774311936 free
+2023-07-11T12:37:31.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 767971328 free
+2023-07-11T12:37:31.748+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:31.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 767971328 free
+2023-07-11T12:37:35.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:35.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:35.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:35.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:35.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:35.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:35.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:35.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:35.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:36.755+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 729034752 free
+2023-07-11T12:37:36.755+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:36.755+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 729034752 free
+2023-07-11T12:37:41.753+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 712433664 free
+2023-07-11T12:37:41.753+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:41.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 712433664 free
+2023-07-11T12:37:45.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:45.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:45.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:45.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:45.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:45.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:45.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:46.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 707870720 free
+2023-07-11T12:37:46.746+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:46.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 707870720 free
+2023-07-11T12:37:51.751+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 705323008 free
+2023-07-11T12:37:51.752+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:51.752+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 705323008 free
+2023-07-11T12:37:55.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:55.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:55.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:55.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:55.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:55.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:55.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:37:55.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:37:55.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:37:56.751+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 705843200 free
+2023-07-11T12:37:56.751+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:37:56.751+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 705843200 free
+2023-07-11T12:38:01.749+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 677097472 free
+2023-07-11T12:38:01.750+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:01.750+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 677097472 free
+2023-07-11T12:38:05.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:05.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:05.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:05.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:05.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:05.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:05.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:06.743+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 654647296 free
+2023-07-11T12:38:06.743+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:06.743+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 654647296 free
+2023-07-11T12:38:11.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 652025856 free
+2023-07-11T12:38:11.755+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:11.755+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 652025856 free
+2023-07-11T12:38:15.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:15.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:15.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:16.743+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 556679168 free
+2023-07-11T12:38:16.744+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:16.744+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 556679168 free
+2023-07-11T12:38:21.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 586657792 free
+2023-07-11T12:38:21.746+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:21.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 586657792 free
+2023-07-11T12:38:24.602+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:63442 to /127.0.0.1:63371.
+2023-07-11T12:38:24.659+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 141: received class org.gradle.launcher.daemon.protocol.Build
+2023-07-11T12:38:24.659+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 141: Received non-IO message from client: Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:38:24.661+0530 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}.
+2023-07-11T12:38:24.661+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin} with connection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63442.
+2023-07-11T12:38:24.666+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63442] after 2.0 minutes of idle
+2023-07-11T12:38:24.667+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:38:24.668+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:38:24.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:38:24.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:24.681+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:24.681+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:38:24.682+0530 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}. Dispatching build started information...
+2023-07-11T12:38:24.682+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:38:24.683+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 143: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@15828e41
+2023-07-11T12:38:24.686+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 141: received class org.gradle.launcher.daemon.protocol.CloseInput
+2023-07-11T12:38:24.687+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 141: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@7c991bd6
+2023-07-11T12:38:24.693+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [USERDOMAIN_ROAMINGPROFILE, LOCALAPPDATA, PROCESSOR_LEVEL, USERDOMAIN, LOGONSERVER, FPS_BROWSER_APP_PROFILE_STRING, JAVA_HOME, SESSIONNAME, ALLUSERSPROFILE, PROCESSOR_ARCHITECTURE, PSModulePath, SystemDrive, OneDrive, APPDATA, USERNAME, ProgramFiles(x86), CommonProgramFiles, Path, FPS_BROWSER_USER_PROFILE_STRING, PATHEXT, DriverData, OS, COMPUTERNAME, PROCESSOR_REVISION, CommonProgramW6432, ComSpec, ProgramData, ProgramW6432, TEMP, HOMEPATH, SystemRoot, PROCESSOR_IDENTIFIER, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), ProgramFiles, PUBLIC, windir, NUMBER_OF_PROCESSORS, =::, IDEA_INITIAL_DIRECTORY, EFC_15168, ZES_ENABLE_SYSMAN]
+2023-07-11T12:38:24.703+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2023-07-11T12:38:24.706+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 2564). The daemon log file: C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon\7.4\daemon-2564.out.log
+2023-07-11T12:38:24.712+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting 2nd build in daemon [uptime: 3 mins 29.402 secs, performance: 100%]
+2023-07-11T12:38:24.713+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+2023-07-11T12:38:24.713+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+2023-07-11T12:38:24.714+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2023-07-11T12:38:24.714+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+BUILD SUCCESSFUL in 5s
+35 actionable tasks: 35 up-to-date
+2023-07-11T12:38:29.714+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2023-07-11T12:38:29.731+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:38:29.731+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63442]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@814cca9 with state Busy
+2023-07-11T12:38:29.731+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63442]
+2023-07-11T12:38:29.731+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:38:29.731+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:38:29.731+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:38:29.732+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:38:29.732+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:29.733+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:29.733+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:38:29.734+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@d3fa788]
+2023-07-11T12:38:29.734+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 140: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@d3fa788]
+2023-07-11T12:38:29.734+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=7b6065d4-36fc-4fd6-9e48-ad1a1fb64fba, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:38:29.734+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 141: received class org.gradle.launcher.daemon.protocol.Finished
+2023-07-11T12:38:29.735+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 141: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@399b9a21
+2023-07-11T12:38:29.735+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@399b9a21
+2023-07-11T12:38:29.735+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 140: stopping connection
+2023-07-11T12:38:29.735+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2023-07-11T12:38:29.735+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 141: received null
+2023-07-11T12:38:29.735+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 141: Received end-of-input from client.
+2023-07-11T12:38:29.735+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 140: stopping connection
+2023-07-11T12:38:31.740+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 569798656 free
+2023-07-11T12:38:31.741+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:31.741+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 569798656 free
+2023-07-11T12:38:35.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:35.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:35.693+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:35.695+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:35.695+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:35.696+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:36.747+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 778031104 free
+2023-07-11T12:38:36.747+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:36.747+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 778031104 free
+2023-07-11T12:38:41.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 770600960 free
+2023-07-11T12:38:41.754+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:41.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 770600960 free
+2023-07-11T12:38:45.653+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:45.653+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:45.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:45.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:45.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:45.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:45.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:45.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:45.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:46.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 769052672 free
+2023-07-11T12:38:46.746+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:46.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 769052672 free
+2023-07-11T12:38:51.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 723771392 free
+2023-07-11T12:38:51.754+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:51.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 723771392 free
+2023-07-11T12:38:55.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:55.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:55.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:38:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:38:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:38:56.740+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 721022976 free
+2023-07-11T12:38:56.741+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:38:56.741+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 721022976 free
+2023-07-11T12:39:01.751+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 705974272 free
+2023-07-11T12:39:01.752+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:01.752+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 705974272 free
+2023-07-11T12:39:05.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:05.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:05.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:05.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:05.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:05.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:05.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:06.749+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 707231744 free
+2023-07-11T12:39:06.749+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:06.750+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 707231744 free
+2023-07-11T12:39:11.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 774963200 free
+2023-07-11T12:39:11.748+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:11.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 774963200 free
+2023-07-11T12:39:15.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:15.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:15.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:15.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:15.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:15.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:15.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:16.745+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 766828544 free
+2023-07-11T12:39:16.745+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:16.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 766828544 free
+2023-07-11T12:39:21.747+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 764043264 free
+2023-07-11T12:39:21.747+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:21.747+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 764043264 free
+2023-07-11T12:39:25.653+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:25.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:25.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:25.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:25.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:25.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:25.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:25.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:25.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:26.751+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 760864768 free
+2023-07-11T12:39:26.751+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:26.752+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 760864768 free
+2023-07-11T12:39:31.744+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 768610304 free
+2023-07-11T12:39:31.744+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:31.744+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 768610304 free
+2023-07-11T12:39:35.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:35.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:35.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:35.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:35.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:35.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:35.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:36.753+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 766316544 free
+2023-07-11T12:39:36.753+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:36.753+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 766316544 free
+2023-07-11T12:39:41.745+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 767283200 free
+2023-07-11T12:39:41.746+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:41.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 767283200 free
+2023-07-11T12:39:45.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:45.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:45.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:45.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:45.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:45.670+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:45.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:45.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:45.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:46.744+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 792924160 free
+2023-07-11T12:39:46.745+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:46.745+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 792924160 free
+2023-07-11T12:39:51.744+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 778792960 free
+2023-07-11T12:39:51.744+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:51.745+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 778792960 free
+2023-07-11T12:39:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:55.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:55.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:55.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:39:55.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:39:55.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:39:56.741+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 779132928 free
+2023-07-11T12:39:56.741+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:39:56.741+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 779132928 free
+2023-07-11T12:40:01.755+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 782622720 free
+2023-07-11T12:40:01.755+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:40:01.755+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 782622720 free
+2023-07-11T12:40:05.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:05.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:05.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:05.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:05.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:05.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:06.747+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 780578816 free
+2023-07-11T12:40:06.747+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:40:06.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 780578816 free
+2023-07-11T12:40:11.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 771796992 free
+2023-07-11T12:40:11.754+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:40:11.754+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 771796992 free
+2023-07-11T12:40:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:15.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:15.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:15.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:15.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:15.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:16.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 771547136 free
+2023-07-11T12:40:16.746+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:40:16.746+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 771547136 free
+2023-07-11T12:40:21.750+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 565256192 free
+2023-07-11T12:40:21.750+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:40:21.750+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 565256192 free
+2023-07-11T12:40:25.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:25.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:25.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:25.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:25.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:25.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:25.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:25.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:25.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:31.744+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 790069248 free
+2023-07-11T12:40:31.744+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:40:31.744+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 790069248 free
+2023-07-11T12:40:35.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:35.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:35.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:35.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:35.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:35.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:35.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:45.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:45.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:45.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:45.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:45.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:45.670+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:55.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:55.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:55.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:55.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:55.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:40:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:56.654+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:63501 to /127.0.0.1:63371.
+2023-07-11T12:40:56.714+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 244: received class org.gradle.launcher.daemon.protocol.Build
+2023-07-11T12:40:56.715+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 244: Received non-IO message from client: Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:40:56.716+0530 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}.
+2023-07-11T12:40:56.716+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin} with connection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63501.
+2023-07-11T12:40:56.724+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63501] after 2.0 minutes of idle
+2023-07-11T12:40:56.724+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:40:56.724+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:40:56.725+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:40:56.731+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:56.733+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:56.733+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:40:56.734+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:40:56.734+0530 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}. Dispatching build started information...
+2023-07-11T12:40:56.735+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 246: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@37e61efd
+2023-07-11T12:40:56.738+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 244: received class org.gradle.launcher.daemon.protocol.CloseInput
+2023-07-11T12:40:56.738+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 244: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@1b5c19d7
+2023-07-11T12:40:56.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 786935808 free
+2023-07-11T12:40:56.748+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:40:56.748+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [USERDOMAIN_ROAMINGPROFILE, LOCALAPPDATA, PROCESSOR_LEVEL, USERDOMAIN, LOGONSERVER, FPS_BROWSER_APP_PROFILE_STRING, JAVA_HOME, SESSIONNAME, ALLUSERSPROFILE, PROCESSOR_ARCHITECTURE, PSModulePath, SystemDrive, OneDrive, APPDATA, USERNAME, ProgramFiles(x86), CommonProgramFiles, Path, FPS_BROWSER_USER_PROFILE_STRING, PATHEXT, DriverData, OS, COMPUTERNAME, PROCESSOR_REVISION, CommonProgramW6432, ComSpec, ProgramData, ProgramW6432, TEMP, HOMEPATH, SystemRoot, PROCESSOR_IDENTIFIER, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), ProgramFiles, PUBLIC, windir, NUMBER_OF_PROCESSORS, =::, IDEA_INITIAL_DIRECTORY, EFC_15168, ZES_ENABLE_SYSMAN]
+2023-07-11T12:40:56.748+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 786935808 free
+2023-07-11T12:40:56.759+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2023-07-11T12:40:56.760+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 2564). The daemon log file: C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon\7.4\daemon-2564.out.log
+2023-07-11T12:40:56.764+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting 3rd build in daemon [uptime: 6 mins 1.455 secs, performance: 99%]
+2023-07-11T12:40:56.765+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+2023-07-11T12:40:56.765+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+2023-07-11T12:40:56.765+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2023-07-11T12:40:56.767+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+BUILD SUCCESSFUL in 1s
+35 actionable tasks: 35 up-to-date
+2023-07-11T12:40:58.371+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2023-07-11T12:40:58.388+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:40:58.388+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63501]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@814cca9 with state Busy
+2023-07-11T12:40:58.388+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63501]
+2023-07-11T12:40:58.388+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:40:58.389+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:40:58.389+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:40:58.397+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:40:58.420+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:40:58.431+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:40:58.431+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:40:58.431+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@652c4b15]
+2023-07-11T12:40:58.431+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@652c4b15]
+2023-07-11T12:40:58.432+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=ba1d4db9-db96-416d-a399-9067d31f7093, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:40:58.432+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 244: received class org.gradle.launcher.daemon.protocol.Finished
+2023-07-11T12:40:58.432+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 244: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@159be4cc
+2023-07-11T12:40:58.432+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@159be4cc
+2023-07-11T12:40:58.432+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: stopping connection
+2023-07-11T12:40:58.433+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2023-07-11T12:40:58.433+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 244: received null
+2023-07-11T12:40:58.433+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 244: Received end-of-input from client.
+2023-07-11T12:40:58.433+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: stopping connection
+2023-07-11T12:41:01.742+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 743198720 free
+2023-07-11T12:41:01.742+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:41:01.743+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 743198720 free
+2023-07-11T12:41:05.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:05.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:05.673+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:05.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:05.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:05.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:06.741+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 389115904 free
+2023-07-11T12:41:06.741+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:41:06.741+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 389115904 free
+2023-07-11T12:41:11.752+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 788176896 free
+2023-07-11T12:41:11.752+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:41:11.752+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 788176896 free
+2023-07-11T12:41:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:15.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:15.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:15.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:15.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:15.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:15.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:15.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:15.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:25.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:25.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:25.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:25.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:25.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:25.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:25.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:25.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:25.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:35.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:35.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:35.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:35.673+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:35.675+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:35.675+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:35.675+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:36.529+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:63527 to /127.0.0.1:63371.
+2023-07-11T12:41:36.559+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 346: received class org.gradle.launcher.daemon.protocol.Build
+2023-07-11T12:41:36.559+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 346: Received non-IO message from client: Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:41:36.560+0530 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}.
+2023-07-11T12:41:36.560+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin} with connection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63527.
+2023-07-11T12:41:36.562+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63527] after 0.0 minutes of idle
+2023-07-11T12:41:36.562+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:36.562+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:36.563+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:41:36.564+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:36.568+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:36.569+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:41:36.569+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:41:36.569+0530 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}. Dispatching build started information...
+2023-07-11T12:41:36.570+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 246: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@6ce3e9f3
+2023-07-11T12:41:36.573+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 346: received class org.gradle.launcher.daemon.protocol.CloseInput
+2023-07-11T12:41:36.573+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 346: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@70783418
+2023-07-11T12:41:36.576+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [USERDOMAIN_ROAMINGPROFILE, LOCALAPPDATA, PROCESSOR_LEVEL, USERDOMAIN, LOGONSERVER, FPS_BROWSER_APP_PROFILE_STRING, JAVA_HOME, SESSIONNAME, ALLUSERSPROFILE, PROCESSOR_ARCHITECTURE, PSModulePath, SystemDrive, OneDrive, APPDATA, USERNAME, ProgramFiles(x86), CommonProgramFiles, Path, FPS_BROWSER_USER_PROFILE_STRING, PATHEXT, DriverData, OS, COMPUTERNAME, PROCESSOR_REVISION, CommonProgramW6432, ComSpec, ProgramData, ProgramW6432, TEMP, HOMEPATH, SystemRoot, PROCESSOR_IDENTIFIER, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), ProgramFiles, PUBLIC, windir, NUMBER_OF_PROCESSORS, =::, IDEA_INITIAL_DIRECTORY, EFC_15168, ZES_ENABLE_SYSMAN]
+2023-07-11T12:41:36.581+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2023-07-11T12:41:36.582+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 2564). The daemon log file: C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon\7.4\daemon-2564.out.log
+2023-07-11T12:41:36.583+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting 4th build in daemon [uptime: 6 mins 41.276 secs, performance: 99%]
+2023-07-11T12:41:36.583+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2023-07-11T12:41:36.584+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] Closing daemon's stdin at end of input.
+2023-07-11T12:41:36.584+0530 [INFO] [org.gradle.launcher.daemon.server.exec.ForwardClientInput] The daemon will no longer process any standard input.
+2023-07-11T12:41:36.585+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+
+BUILD SUCCESSFUL in 1s
+35 actionable tasks: 35 up-to-date
+2023-07-11T12:41:37.751+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2023-07-11T12:41:37.767+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63527]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@814cca9 with state Busy
+2023-07-11T12:41:37.767+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63527]
+2023-07-11T12:41:37.767+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:41:37.767+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:37.767+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:37.774+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:41:37.775+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:37.785+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:37.785+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@32b5b5f7]
+2023-07-11T12:41:37.785+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@32b5b5f7]
+2023-07-11T12:41:37.785+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:41:37.785+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=1ad7bcc6-ae0c-4a8e-b022-dd88838d6388, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:41:37.786+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 346: received class org.gradle.launcher.daemon.protocol.Finished
+2023-07-11T12:41:37.786+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 346: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@7ebfd467
+2023-07-11T12:41:37.786+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@7ebfd467
+2023-07-11T12:41:37.786+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2023-07-11T12:41:37.786+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 346: received null
+2023-07-11T12:41:37.786+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 346: Received end-of-input from client.
+2023-07-11T12:41:37.786+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: stopping connection
+2023-07-11T12:41:37.787+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: stopping connection
+2023-07-11T12:41:41.740+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 724242432 free
+2023-07-11T12:41:41.740+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:41:41.740+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 724242432 free
+2023-07-11T12:41:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:45.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:45.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:45.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:45.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:46.743+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 667205632 free
+2023-07-11T12:41:46.743+0530 [DEBUG] [org.gradle.workers.internal.WorkerDaemonExpiration] Will attempt to release 797 of memory
+2023-07-11T12:41:46.743+0530 [DEBUG] [org.gradle.process.internal.health.memory.DefaultMemoryManager] 835851878 memory requested, 0 released, 667205632 free
+2023-07-11T12:41:55.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:55.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:55.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:55.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:55.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:41:55.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:55.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:58.554+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:63548 to /127.0.0.1:63371.
+2023-07-11T12:41:58.560+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 447: received class org.gradle.launcher.daemon.protocol.Build
+2023-07-11T12:41:58.560+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 447: Received non-IO message from client: Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:41:58.560+0530 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}.
+2023-07-11T12:41:58.560+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin} with connection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63548.
+2023-07-11T12:41:58.561+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: started DaemonCommandExecution[command = Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63548] after 0.0 minutes of idle
+2023-07-11T12:41:58.561+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as busy, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:58.561+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:58.561+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:41:58.562+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:58.563+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:58.564+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:41:58.564+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:41:58.564+0530 [INFO] [org.gradle.launcher.daemon.server.exec.StartBuildOrRespondWithBusy] Daemon is about to start building Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}. Dispatching build started information...
+2023-07-11T12:41:58.564+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 246: dispatching org.gradle.launcher.daemon.protocol.BuildStarted@1f13e6bf
+2023-07-11T12:41:58.565+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.EstablishBuildEnvironment] Configuring env variables: [USERDOMAIN_ROAMINGPROFILE, LOCALAPPDATA, PROCESSOR_LEVEL, USERDOMAIN, LOGONSERVER, FPS_BROWSER_APP_PROFILE_STRING, JAVA_HOME, SESSIONNAME, ALLUSERSPROFILE, PROCESSOR_ARCHITECTURE, PSModulePath, SystemDrive, OneDrive, APPDATA, USERNAME, ProgramFiles(x86), CommonProgramFiles, Path, FPS_BROWSER_USER_PROFILE_STRING, PATHEXT, DriverData, OS, COMPUTERNAME, PROCESSOR_REVISION, CommonProgramW6432, ComSpec, ProgramData, ProgramW6432, TEMP, HOMEPATH, SystemRoot, PROCESSOR_IDENTIFIER, HOMEDRIVE, USERPROFILE, TMP, CommonProgramFiles(x86), ProgramFiles, PUBLIC, windir, NUMBER_OF_PROCESSORS, =::, IDEA_INITIAL_DIRECTORY, EFC_15168, ZES_ENABLE_SYSMAN]
+2023-07-11T12:41:58.566+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 447: received class org.gradle.launcher.daemon.protocol.CloseInput
+2023-07-11T12:41:58.566+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 447: Received IO message from client: org.gradle.launcher.daemon.protocol.CloseInput@303dd1ca
+2023-07-11T12:41:58.567+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.LogToClient] About to start relaying all logs to the client via the connection.
+2023-07-11T12:41:58.567+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogToClient] The client will now receive all logging from the daemon (pid: 2564). The daemon log file: C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon\7.4\daemon-2564.out.log
+2023-07-11T12:41:58.568+0530 [INFO] [org.gradle.launcher.daemon.server.exec.LogAndCheckHealth] Starting 5th build in daemon [uptime: 7 mins 3.261 secs, performance: 99%]
+2023-07-11T12:41:58.568+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has started executing the build.
+2023-07-11T12:41:58.568+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] Executing build with daemon context: DefaultDaemonContext[uid=089d25a9-f15f-4529-b1b6-8c01e201556d,javaHome=C:\Users\ROSHAN\.jdks\jbr-17.0.7,daemonRegistryDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\daemon,pid=2564,idleTimeout=10800000,priority=NORMAL,daemonOpts=--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.base/java.lang=ALL-UNNAMED,--add-opens,java.base/java.lang.invoke=ALL-UNNAMED,--add-opens,java.base/java.util=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.prefs/java.util.prefs=ALL-UNNAMED,--add-opens,java.base/java.nio.charset=ALL-UNNAMED,--add-opens,java.base/java.net=ALL-UNNAMED,--add-opens,java.base/java.util.concurrent.atomic=ALL-UNNAMED,-Xmx2048m,-Dfile.encoding=UTF-8,-Duser.country=US,-Duser.language=en,-Duser.variant]
+Closing daemon's stdin at end of input.
+
+BUILD SUCCESSFUL in 877ms
+35 actionable tasks: 35 up-to-date
+2023-07-11T12:41:59.461+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ExecuteBuild] The daemon has finished executing the build.
+2023-07-11T12:41:59.478+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: finished waiting for DaemonCommandExecution[command = Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63548]. Result org.gradle.launcher.daemon.server.DaemonStateCoordinator@814cca9 with state Busy
+2023-07-11T12:41:59.478+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Command execution: completed DaemonCommandExecution[command = Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}, connection = DefaultDaemonConnection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63548]
+2023-07-11T12:41:59.478+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] resetting idle timer
+2023-07-11T12:41:59.478+0530 [INFO] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Marking the daemon as idle, address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:59.478+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Marking busy by address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:41:59.485+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:41:59.485+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:41:59.493+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:41:59.493+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon is running. Sleeping until state changes.
+2023-07-11T12:41:59.493+0530 [DEBUG] [org.gradle.launcher.daemon.server.exec.ReturnResult] Daemon is dispatching the build result: Success[value=org.gradle.launcher.exec.BuildActionResult@3f18c1f1]
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: dispatching Success[value=org.gradle.launcher.exec.BuildActionResult@3f18c1f1]
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: Build{id=c6c49939-0533-4861-b672-5a54ea1c27dc, currentDir=C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppeAdmin}
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 447: received class org.gradle.launcher.daemon.protocol.Finished
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 447: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@3efa39bd
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@3efa39bd
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: stopping connection
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 447: received null
+2023-07-11T12:41:59.494+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 447: Received end-of-input from client.
+2023-07-11T12:41:59.495+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 243: stopping connection
+2023-07-11T12:42:05.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:05.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:05.685+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:05.686+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:05.686+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:05.686+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:15.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:15.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:15.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:15.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:15.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:15.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:25.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:25.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:25.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:25.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:25.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:25.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:25.673+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:25.673+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:25.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:35.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:35.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:35.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:35.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:35.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:35.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:35.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:45.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:45.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:45.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:45.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:45.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:45.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:45.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:45.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:45.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:55.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:55.654+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:55.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:55.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:55.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:42:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:42:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:42:55.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:05.657+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:05.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:05.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:05.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:05.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:05.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:05.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:05.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:05.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:15.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:15.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:15.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:15.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:15.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:15.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:15.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:15.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:15.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:25.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:25.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:25.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:25.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:25.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:25.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:25.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:25.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:25.670+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:35.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:35.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:35.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:35.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:35.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:35.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:35.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:45.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:45.660+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:45.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:45.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:45.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:45.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:45.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:45.666+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:45.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:55.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:55.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:55.663+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:55.664+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:43:55.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:43:55.665+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:43:55.670+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:05.652+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:05.652+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:05.653+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:05.655+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:05.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:05.656+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:05.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:05.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:05.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:15.658+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:15.659+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:15.661+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:15.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:15.662+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:15.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:15.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:15.669+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:25.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:25.667+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:25.668+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:25.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:25.671+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:25.672+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:25.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire shared lock on daemon addresses registry.
+2023-07-11T12:44:25.674+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:25.675+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:31.280+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.TcpIncomingConnector] Accepted connection from /127.0.0.1:63607 to /127.0.0.1:63371.
+2023-07-11T12:44:31.306+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 549: received class org.gradle.launcher.daemon.protocol.StopWhenIdle
+2023-07-11T12:44:31.307+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 549: Received non-IO message from client: StopWhenIdle[id=8b9e37b8-a2ff-46cd-a9b6-d03f5dffc0d2]
+2023-07-11T12:44:31.308+0530 [INFO] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received command: StopWhenIdle[id=8b9e37b8-a2ff-46cd-a9b6-d03f5dffc0d2].
+2023-07-11T12:44:31.308+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Starting executing command: StopWhenIdle[id=8b9e37b8-a2ff-46cd-a9b6-d03f5dffc0d2] with connection: socket connection from /127.0.0.1:63371 to /127.0.0.1:63607.
+2023-07-11T12:44:31.308+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Storing daemon stop event: stop command received
+2023-07-11T12:44:31.320+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Storing daemon stop event with timestamp 1689059671309
+2023-07-11T12:44:31.324+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:44:31.325+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:31.327+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:31.328+0530 [LIFECYCLE] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Daemon will be stopped at the end of the build stop command received
+2023-07-11T12:44:31.328+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] Marking daemon stopped due to stop command received. The daemon is running a build: false
+2023-07-11T12:44:31.329+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonStateCoordinator] daemon has stopped.
+2023-07-11T12:44:31.329+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 548: dispatching Success[value=null]
+2023-07-11T12:44:31.329+0530 [DEBUG] [org.gradle.launcher.daemon.server.Daemon] stop() called on daemon
+2023-07-11T12:44:31.329+0530 [INFO] [org.gradle.launcher.daemon.server.Daemon] Stop requested. Daemon is removing its presence from the registry...
+2023-07-11T12:44:31.330+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 549: received class org.gradle.launcher.daemon.protocol.Finished
+2023-07-11T12:44:31.329+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Finishing executing command: StopWhenIdle[id=8b9e37b8-a2ff-46cd-a9b6-d03f5dffc0d2]
+2023-07-11T12:44:31.330+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 549: Received non-IO message from client: org.gradle.launcher.daemon.protocol.Finished@53663e74
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultIncomingConnectionHandler] Received finished message: org.gradle.launcher.daemon.protocol.Finished@53663e74
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 548: stopping connection
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Removing our presence to clients, eg. removing this address from the registry: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.internal.remote.internal.inet.SocketConnection] Discarding EOFException: java.io.EOFException
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 549: received null
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.launcher.daemon.server.DefaultDaemonConnection] thread 549: Received end-of-input from client.
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:44:31.331+0530 [DEBUG] [org.gradle.launcher.daemon.server.SynchronizedDispatchConnection] thread 548: stopping connection
+2023-07-11T12:44:31.343+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:44:31.344+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:31.353+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.
+2023-07-11T12:44:31.354+0530 [DEBUG] [org.gradle.launcher.daemon.server.DaemonRegistryUpdater] Address removed from registry.
+2023-07-11T12:44:31.362+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for jars (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\jars-9)
+2023-07-11T12:44:31.362+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on jars (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\jars-9).
+2023-07-11T12:44:31.364+0530 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] jars (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\jars-9) has last been fully cleaned up 0 hours ago
+2023-07-11T12:44:31.366+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for Artifact transforms cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\transforms-3)
+2023-07-11T12:44:31.366+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on Artifact transforms cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\transforms-3).
+2023-07-11T12:44:31.368+0530 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] Artifact transforms cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\transforms-3) has last been fully cleaned up 0 hours ago
+2023-07-11T12:44:31.420+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file content cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\fileContent)
+2023-07-11T12:44:31.420+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file content cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\fileContent).
+2023-07-11T12:44:31.421+0530 [DEBUG] [org.gradle.internal.watch.vfs.impl.WatchingVirtualFileSystem] Closing VFS, dropping state
+2023-07-11T12:44:31.437+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for artifact cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\modules-2)
+2023-07-11T12:44:31.437+0530 [DEBUG] [org.gradle.internal.watch.registry.impl.DefaultFileWatcherRegistry] Finished listening to file system change events
+2023-07-11T12:44:31.437+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-metadata.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\modules-2\metadata-2.97\module-metadata.bin)
+2023-07-11T12:44:31.439+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifact.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\modules-2\metadata-2.97\module-artifact.bin)
+2023-07-11T12:44:31.439+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache module-artifacts.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\modules-2\metadata-2.97\module-artifacts.bin)
+2023-07-11T12:44:31.439+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on artifact cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\modules-2).
+2023-07-11T12:44:31.440+0530 [DEBUG] [org.gradle.cache.internal.DefaultPersistentDirectoryStore] artifact cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\modules-2) has last been fully cleaned up 0 hours ago
+2023-07-11T12:44:31.441+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for journal cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1)
+2023-07-11T12:44:31.441+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache file-access.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1\file-access.bin)
+2023-07-11T12:44:31.442+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on journal cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1).
+2023-07-11T12:44:31.442+0530 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache journal cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\journal-1) was closed 2 times.
+2023-07-11T12:44:31.444+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for file hash cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\fileHashes)
+2023-07-11T12:44:31.444+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache fileHashes.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\fileHashes\fileHashes.bin)
+2023-07-11T12:44:31.447+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache resourceHashesCache.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\fileHashes\resourceHashesCache.bin)
+2023-07-11T12:44:31.448+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on file hash cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\fileHashes).
+2023-07-11T12:44:31.449+0530 [DEBUG] [org.gradle.cache.internal.DefaultCacheAccess] Cache Generated Gradle JARs cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\generated-gradle-jars) was closed 0 times.
+2023-07-11T12:44:31.451+0530 [DEBUG] [org.gradle.cache.internal.LockOnDemandCrossProcessCacheAccess] Releasing file lock for execution history cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\executionHistory)
+2023-07-11T12:44:31.452+0530 [DEBUG] [org.gradle.cache.internal.btree.BTreePersistentIndexedCache] Closing cache executionHistory.bin (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\executionHistory\executionHistory.bin)
+2023-07-11T12:44:31.454+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on execution history cache (C:\Users\ROSHAN\AndroidStudioProjects\TheCupCakeShoppe\caches\7.4\executionHistory).
+Daemon vm is shutting down... The daemon has exited normally or was terminated in response to a user interrupt.
+2023-07-11T12:44:31.462+0530 [DEBUG] [org.gradle.launcher.daemon.registry.PersistentDaemonRegistry] Removing daemon address: [122dd6e8-0fb4-4730-bf84-7b6eb1f6e55a port:63371, addresses:[localhost/127.0.0.1]]
+2023-07-11T12:44:31.473+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Waiting to acquire exclusive lock on daemon addresses registry.
+2023-07-11T12:44:31.474+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Lock acquired on daemon addresses registry.
+2023-07-11T12:44:31.488+0530 [DEBUG] [org.gradle.cache.internal.DefaultFileLockManager] Releasing lock on daemon addresses registry.

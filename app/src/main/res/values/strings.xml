@@ -1,0 +1,41 @@
+<resources>
+    <string name="app_name">The CupCake Shoppe</string>
+    <string name="caption">The mere mention of cupcakes causes a spontaneous outburst of happiness.</string>
+    <string name="sign_up">Sign Up</string>
+    <string name="the_cupcake_shoppe">The CupCake Shoppe</string>
+    <string name="sign_in">Sign In</string>
+    <string name="title_activity_home">HomeActivity</string>
+    <string name="navigation_drawer_open">Open navigation drawer</string>
+    <string name="navigation_drawer_close">Close navigation drawer</string>
+    <string name="nav_header_title">Android Studio</string>
+    <string name="nav_header_subtitle">android.studio@android.com</string>
+    <string name="nav_header_desc">Navigation header</string>
+    <string name="action_settings">Settings</string>
+
+    <string name="menu_home">Home</string>
+    <string name="menu_gallery">Gallery</string>
+    <string name="menu_slideshow">Slideshow</string>
+    <string name="signup">Sign Up</string>
+    <string name="password">Password</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="full_name">Full Name</string>
+    <string name="phone_no">Phone Number</string>
+    <string name="log_password">Password</string>
+    <string name="log_sign_in">Sign In</string>
+    <string name="login">Login</string>
+    <string name="Reg_full_name">Full Name</string>
+    <string name="Reg_sign_up">Sign Up</string>
+    <string name="cupcake_shoppe">The CupCake Shoppe</string>
+    <string name="menu">Menu</string>
+    <string name="cart">Cart</string>
+    <string name="orders">Orders</string>
+    <string name="log_out">Log Out</string>
+    <string name="name_of_menu">Name of Menu</string>
+    <string name="name_of_food">Name of food</string>
+    <string name="food_name">Food Name</string>
+    <string name="food_price">Food Price</string>
+    <string name="description">Description</string>
+    <string name="login_page">Login Page</string>
+    <string name="registration_page">Registration Page</string>
+    <string name="c_food_price">Food Price</string>
+</resources>

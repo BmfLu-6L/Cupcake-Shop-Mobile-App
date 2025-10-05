@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/cupcake_background"
+    tools:context=".RegistrationActivity">
+
+    <ImageView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentStart="true"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="center"
+        android:layout_marginStart="112dp"
+        android:layout_marginTop="83dp"
+        android:layout_marginEnd="118dp"
+        android:layout_marginBottom="466dp"
+        android:src="@drawable/the_cupcake_shoppe" />
+
+    <TextView
+        android:id="@+id/login"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="687dp"
+        android:gravity="center"
+        android:text="@string/registration_page"
+        android:textColor="@color/black"
+        android:textSize="25sp"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_marginLeft="8dp"
+        android:layout_marginRight="8dp"
+        android:layout_centerInParent="true"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <androidx.appcompat.widget.AppCompatEditText
+
+            android:id="@+id/Name"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:minHeight="48dp"
+            android:text="@string/Reg_full_name"
+            android:drawableLeft="@drawable/ic_baseline_person_24"
+            android:drawablePadding="13sp"
+            android:inputType="text"
+            android:textStyle="bold"
+            android:textColorHint="@android:color/black" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+
+            android:id="@+id/Phone"
+            android:layout_width="match_parent"
+            android:layout_height="64dp"
+            android:minHeight="48dp"
+            android:inputType="phone"
+            android:text="@string/phone_no"
+            android:drawableLeft="@drawable/ic_baseline_phone_24"
+            android:drawablePadding="13sp"
+            android:textStyle="bold"
+            android:textColorHint="@android:color/black" />
+
+        <androidx.appcompat.widget.AppCompatEditText
+
+            android:id="@+id/Password"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:minHeight="48dp"
+            android:text="@string/log_password"
+            android:drawableLeft="@drawable/ic_baseline_password_24"
+            android:drawablePadding="13sp"
+            android:textStyle="bold"
+            android:textColorHint="@android:color/black" />
+
+    </LinearLayout>
+
+
+    <Button
+        android:id="@+id/btnSign_Up"
+        android:layout_width="291dp"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentBottom="true"
+        android:layout_marginEnd="77dp"
+        android:layout_marginBottom="171dp"
+        android:gravity="center"
+        android:text="@string/Reg_sign_up" />
+
+
+</RelativeLayout>
